@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+exchange_rates.json
+
+# Temp
+sqx-web/screenshot.png
+sqx-web/screenshot.py

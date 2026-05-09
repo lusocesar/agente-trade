@@ -1,0 +1,127 @@
+symbol,description,category,data_type,pip_tick_size,pip_tick_step,point_value,default_spread,default_slippage,min_distance,order_size_multiplier,order_size_step,commissions_model,triple_swap,rollout_hour,contract_size,leverage,value_per_pip,quote_currency,rate_to_usd,max_trade_size,time_zone
+AAVE-USD,Aave vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,1 token,2%,USD 1 per $1.00,N/A,N/A,1000,MT4 server
+ADAUSD,Cardano vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,100 coins,2%,USD 1 per $0.01,N/A,N/A,200,MT4 server
+AUDCAD,Australian Dollar vs Canadian Dollar,FOREX,Forex,0.0001,0.00001,73000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"AUD 100,000",1000:1,CAD 10 per 0.0001,CAD,0.730000,50,MT4 server
+AUDCHF,Australian Dollar vs Swiss Franc,FOREX,Forex,0.0001,0.00001,118000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"AUD 100,000",1000:1,CHF 10 per 0.0001,CHF,1.180000,50,MT4 server
+AUDJPY,Australian Dollar vs Japanese Yen,FOREX,Forex,0.01,0.001,670,2.0,1,0,0.01,0.01,None,Wednesday,23:00,"AUD 100,000",1000:1,JPY 1000 per 0.01,JPY,0.006700,50,MT4 server
+AUDNOK,Australian Dollar vs Norwegian Krone,FOREX,Forex,0.0001,0.00001,9000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"AUD 100,000",500:1,NOK 10 per 0.0001,NOK,0.090000,20,MT4 server
+AUDNZD,Australian Dollar vs Kiwi Dollar,FOREX,Forex,0.0001,0.00001,60000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"AUD 100,000",1000:1,NZD 10 per 0.0001,NZD,0.600000,50,MT4 server
+AUDSGD,Australian Dollar vs Singapore Dollar,FOREX,Forex,0.0001,0.00001,75000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"AUD 100,000",500:1,SGD 10 per 0.0001,SGD,0.750000,20,MT4 server
+AUDUSD,Australian Dollar vs US Dollar,FOREX,Forex,0.0001,0.00001,100000,1.5,1,0,0.01,0.01,None,Wednesday,23:00,"AUD 100,000",1000:1,USD 10 per 0.0001,USD,1.000000,100,MT4 server
+AUS200,Australia 200,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,AUD 1 x Index,0.5%,AUD 1 per 1.00,N/A,N/A,250,Sydney
+AVAX-USD,Avalanche vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,1 token,2%,USD 1 per $1.00,N/A,N/A,1000,MT4 server
+BAT-USD,Basic Attention Token vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,100 tokens,2%,USD 1 per $0.01,N/A,N/A,1000,MT4 server
+BCH-JPY,Bitcoin Cash vs JPY,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,1 coin,2%,JPY 1 per 1,N/A,N/A,1000,MT4 server
+BCHUSD,Bitcoin Cash vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,1 coin,2%,USD 1 per $1.00,N/A,N/A,200,MT4 server
+BNB-USD,Binance Coin vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,1 coin,2%,USD 1 per $1.00,N/A,N/A,1000,MT4 server
+BRENT.fs,Brent Crude Futures CFD,COMMODITY_FUTURES,Futures,0.10,0.01,1000,5,2,0,0.01,0.01,None,WEDNESDAY,23:00,"1,000 barrels",1%,USD 100 per 0.10,N/A,N/A,10,New York
+BTC-JPY,Bitcoin vs JPY,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.01,0.01,None,Friday,23:00,1 coin,0.5%,JPY 1 per 1,N/A,N/A,20,MT4 server
+BTCUSD,Bitcoin vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.01,0.01,None,Friday,23:00,1 coin,0.5%,USD 1 per $1.00,N/A,N/A,20,MT4 server
+CAC40.fs,CAC 40 Futures CFD,INDEX_FUTURES,Futures,1.00,1.00,10,1.0,2,0,0.01,0.01,None,WEDNESDAY,23:00,EUR 10 x Index,2%,EUR 10 per 1.00,N/A,N/A,10,Paris
+CADCHF,Canadian Dollar vs Swiss Franc,FOREX,Forex,0.0001,0.00001,118000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"CAD 100,000",1000:1,CHF 10 per 0.0001,CHF,1.180000,50,MT4 server
+CADJPY,Canadian Dollar vs Japanese Yen,FOREX,Forex,0.01,0.001,670,2.0,1,0,0.01,0.01,None,Wednesday,23:00,"CAD 100,000",1000:1,JPY 1000 per 0.01,JPY,0.006700,50,MT4 server
+CADSGD,Canadian Dollar vs Singapore Dollar,FOREX,Forex,0.0001,0.00001,75000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"CAD 100,000",500:1,SGD 10 per 0.0001,SGD,0.750000,20,MT4 server
+CHFJPY,Swiss Franc vs Japanese Yen,FOREX,Forex,0.01,0.001,670,2.0,1,0,0.01,0.01,None,Wednesday,23:00,"CHF 100,000",1000:1,JPY 1000 per 0.01,JPY,0.006700,50,MT4 server
+CHFSEK,Swiss Franc vs Swedish Krona,FOREX,Forex,0.0001,0.00001,9500,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"CHF 100,000",500:1,SEK 10 per 0.0001,SEK,0.095000,20,MT4 server
+CHFSGD,Swiss Franc vs Singapore Dollar,FOREX,Forex,0.0001,0.00001,75000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"CHF 100,000",500:1,SGD 10 per 0.0001,SGD,0.750000,20,MT4 server
+CHINA50.fs,FTSE China A50 Futures CFD,INDEX_FUTURES,Futures,1.00,1.00,1,1.0,2,0,0.01,0.01,None,WEDNESDAY,23:00,USD 1 x Index,3%,USD 1 per 1.00,N/A,N/A,20,Shanghai
+CN50,China 50,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,USD 1 x Index,1.0%,USD 1 per 1.00,N/A,N/A,50,Shanghai
+COMP-USD,Compound vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,1 token,2%,USD 1 per $1.00,N/A,N/A,1000,MT4 server
+COPPER.fs,Copper Futures CFD,COMMODITY_FUTURES,Futures,0.10,0.01,25000,5,2,0,0.01,0.01,None,WEDNESDAY,23:00,"25,000 lbs",1%,USD 2.50 per 0.0001,N/A,N/A,10,Chicago
+CRV-USD,Curve vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,100 tokens,2%,USD 1 per $0.01,N/A,N/A,1000,MT4 server
+DJ30.fs,Dow E-mini Futures CFD,INDEX_FUTURES,Futures,1.00,1.00,5,1.0,2,0,0.01,0.01,None,WEDNESDAY,23:00,USD 5 x Index,1%,USD 5 per 1.00,N/A,N/A,10,New York
+DOGUSD,DogeCoin vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,"1,000 coins",2%,USD 1 per $0.10,N/A,N/A,200,MT4 server
+DOTUSD,Polkadot vs USDr,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,10 tokens,2%,USD 1 per $0.10,N/A,N/A,200,MT4 server
+EOSUSD,EOS vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,100 tokens,2%,USD 1 per $0.01,N/A,N/A,200,MT4 server
+ETH-JPY,Ethereum vs JPY,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.01,0.01,None,Friday,23:00,1 coin,0.5%,JPY 1 per 1,N/A,N/A,50,MT4 server
+ETHUSD,Ethereum vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.01,0.01,None,Friday,23:00,1 coin,0.5%,USD 1 per $1.00,N/A,N/A,50,MT4 server
+EURAUD,Euro vs Australian Dollar,FOREX,Forex,0.0001,0.00001,65000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",1000:1,AUD 10 per 0.0001,AUD,0.650000,50,MT4 server
+EURCAD,Euro vs Canadian Dollar,FOREX,Forex,0.0001,0.00001,73000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",1000:1,CAD 10 per 0.0001,CAD,0.730000,50,MT4 server
+EURCHF,Euro vs Swiss Franc,FOREX,Forex,0.0001,0.00001,118000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",1000:1,CHF 10 per 0.0001,CHF,1.180000,50,MT4 server
+EURGBP,Euro vs British Pound,FOREX,Forex,0.0001,0.00001,130000,1.5,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",1000:1,GBP 10 per 0.0001,GBP,1.300000,100,MT4 server
+EURJPY,Euro vs Japanese Yen,FOREX,Forex,0.01,0.001,670,2.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",1000:1,JPY 1000 per 0.01,JPY,0.006700,100,MT4 server
+EURNOK,Euro vs Norwegian Krone,FOREX,Forex,0.0001,0.00001,9000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",500:1,NOK 10 per 0.0001,NOK,0.090000,20,MT4 server
+EURNZD,Euro vs Kiwi Dollar,FOREX,Forex,0.0001,0.00001,60000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",1000:1,NZD 10 per 0.0001,NZD,0.600000,50,MT4 server
+EURPLN,Euro vs Polish Zloty,FOREX,Forex,0.0001,0.00001,25000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",500:1,PLN 10 per 0.0001,PLN,0.250000,20,MT4 server
+EURSEK,Euro vs Swedish Krona,FOREX,Forex,0.0001,0.00001,9500,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",500:1,SEK 10 per 0.0001,SEK,0.095000,20,MT4 server
+EURSGD,Euro vs Singapore Dollar,FOREX,Forex,0.0001,0.00001,75000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",500:1,SGD 10 per 0.0001,SGD,0.750000,20,MT4 server
+EURUSD,Euro vs US Dollar,FOREX,Forex,0.0001,0.00001,100000,1.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",1000:1,USD 10 per 0.0001,USD,1.000000,100,MT4 server
+EURZAR,Euro vs South Africa Rand,FOREX,Forex,0.0001,0.00001,5500,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"EUR 100,000",1000:1,ZAR 10 per 0.0001,ZAR,0.055000,20,MT4 server
+FRA40,France 40,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,EUR 1 x Index,2.0%,EUR 1 per 1.00,N/A,N/A,250,Paris
+FT100.fs,FTSE 100 Futures CFD,INDEX_FUTURES,Futures,1.00,1.00,10,1.0,2,0,0.01,0.01,None,WEDNESDAY,23:00,GBP 10 x Index,1%,GBP 10 per 1.00,N/A,N/A,10,London
+GBPAUD,British Pound vs Australian Dollar,FOREX,Forex,0.0001,0.00001,65000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",1000:1,AUD 10 per 0.0001,AUD,0.650000,50,MT4 server
+GBPCAD,British Pound vs Canadian Dollar,FOREX,Forex,0.0001,0.00001,73000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",1000:1,CAD 10 per 0.0001,CAD,0.730000,50,MT4 server
+GBPCHF,British Pound vs Swiss Franc,FOREX,Forex,0.0001,0.00001,118000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",1000:1,CHF 10 per 0.0001,CHF,1.180000,50,MT4 server
+GBPJPY,British Pound vs Japanese Yen,FOREX,Forex,0.01,0.001,670,2.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",1000:1,JPY 1000 per 0.01,JPY,0.006700,100,MT4 server
+GBPMXN,British Pound vs Mexico Peso,FOREX,Forex,0.0001,0.00001,4900,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",500:1,MXN 10 per 0.0001,MXN,0.049000,20,MT4 server
+GBPNOK,British Pound vs Norwegian Krone,FOREX,Forex,0.0001,0.00001,9000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",500:1,NOK 10 per 0.0001,NOK,0.090000,20,MT4 server
+GBPNZD,British Pound vs New Zealand Dollar,FOREX,Forex,0.0001,0.00001,60000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",1000:1,NZD 10 per 0.0001,NZD,0.600000,50,MT4 server
+GBPPLN,British Pound vs Polish Zloty,FOREX,Forex,0.0001,0.00001,25000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",500:1,PLN 10 per 0.0001,PLN,0.250000,20,MT4 server
+GBPSEK,British Pound vs Swedish Krona,FOREX,Forex,0.0001,0.00001,9500,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",500:1,SEK 10 per 0.0001,SEK,0.095000,20,MT4 server
+GBPSGD,British Pound vs Singapore Dollar,FOREX,Forex,0.0001,0.00001,75000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",500:1,SGD 10 per 0.0001,SGD,0.750000,20,MT4 server
+GBPUSD,British Pound vs US Dollar,FOREX,Forex,0.0001,0.00001,100000,1.0,1,0,0.01,0.01,None,Wednesday,23:00,"GBP 100,000",1000:1,USD 10 per 0.0001,USD,1.000000,100,MT4 server
+GER40,Germany 40,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,EUR 1 x Index,0.5%,EUR 1 per 1.00,N/A,N/A,250,New York
+HK50,Hong Kong 50,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,HKD 1 x Index,0.5%,HKD 1 per 1.00,N/A,N/A,250,Hong Kong
+HSI.fs,Hang Seng Futures CFD,INDEX_FUTURES,Futures,1.00,1.00,50,1.0,2,0,0.01,0.01,None,WEDNESDAY,23:00,HKD 50 x Index,1%,HKD 50 per 1.00,N/A,N/A,10,Hong Kong
+IT40,Italy 40,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,EUR 1 x Index,2.0%,EUR 1 per 1.00,N/A,N/A,50,Milan
+JPN225,Japan 225,INDEX_CASH,CFD,1.00,1.00,100,1.0,2,0,1,1,None,WEDNESDAY,23:00,JPY 100 x Index,0.5%,JPY 100 per 1.00,N/A,N/A,100,New York
+KSM-USD,Kusama vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,10 tokens,2%,USD 1 per $0.10,N/A,N/A,200,MT4 server
+LNKUSD,Chainlink vs USD,CRYPTO,CFD,1.00,0.01,10,50,2,0,0.10,0.10,None,Friday,23:00,10 tokens,2%,USD 10 per $0.10,N/A,N/A,200,MT4 server
+LRC-USD,Loopring vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,100 tokens,2%,USD 1 per $0.01,N/A,N/A,1000,MT4 server
+LTC-JPY,Litecoin vs JPY,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,1 coin,2%,JPY 1 per 1,N/A,N/A,200,MT4 server
+LTCUSD,Litecoin vs USDollar,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,1 coin,2%,USD 1 per $1.00,N/A,N/A,200,MT4 server
+MANA-USD,Decentraland vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,100 tokens,2%,USD 1 per $0.01,N/A,N/A,1000,MT4 server
+MKR-USD,Maker vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,1 token,2%,USD 1 per $1.00,N/A,N/A,200,MT4 server
+NAS100.fs,Nasdaq 100 E-mini Futures CFD,INDEX_FUTURES,Futures,1.00,1.00,20,1.0,2,0,0.01,0.01,None,WEDNESDAY,23:00,USD 20 x Index,1%,USD 20 per 1.00,N/A,N/A,10,New York
+NATGAS.fs,US Natural Gas Futures CFD,COMMODITY_FUTURES,Futures,0.10,0.01,10000,5,2,0,0.01,0.01,None,WEDNESDAY,23:00,"10,000 MMBtu",1%,USD 10 per 0.001,N/A,N/A,5,Chicago
+NETH25,Netherlands 25,INDEX_CASH,CFD,1.00,1.00,10,1.0,2,0,1,1,None,WEDNESDAY,23:00,EUR 10 x Index,2.0%,EUR 10 per 1.00,N/A,N/A,100,"Amsterdam
+SGFREE Singapore Free"
+NK225.fs,Nikkei 225 Futures CFD,INDEX_FUTURES,Futures,1.00,1.00,500,1.0,2,0,0.01,0.01,None,WEDNESDAY,23:00,JPY 500 x Index,1%,JPY 500 per 1.00,N/A,N/A,10,Singapore
+NOKJPY,Norwegian Krone vs Japanese Yen,FOREX,Forex,0.01,0.001,670,2.0,1,0,0.01,0.01,None,Wednesday,23:00,"NOK 100,000",500:1,JPY 10 per 0.0001,JPY,0.006700,20,MT4 server
+NZDCAD,NZD vs Canadian Dollar,FOREX,Forex,0.0001,0.00001,73000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"NZD 100,000",1000:1,CAD 10 per 0.0001,CAD,0.730000,20,MT4 server
+NZDCHF,NZD vs Swiss Franc,FOREX,Forex,0.0001,0.00001,118000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"NZD 100,000",1000:1,CHF 10 per 0.0001,CHF,1.180000,100,MT4 server
+NZDJPY,New Zealand Dollar vs Japanese Yen,FOREX,Forex,0.01,0.001,670,2.0,1,0,0.01,0.01,None,Wednesday,23:00,"NZD 100,000",1000:1,JPY 1000 per 0.01,JPY,0.006700,20,MT4 server
+NZDUSD,New Zealand Dollar vs US Dollar,FOREX,Forex,0.0001,0.00001,100000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"NZD 100,000",1000:1,USD 10 per 0.0001,USD,1.000000,100,MT4 server
+OMG-USD,OmiseGo vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,10 tokens,2%,USD 1 per $0.10,N/A,N/A,1000,MT4 server
+S&P.fs,S&P 500 E- mini Futures CFD,INDEX_FUTURES,Futures,1.00,1.00,50,1.0,2,0,0.01,0.01,None,WEDNESDAY,23:00,USD 50 x Index,1%,USD 50 per 1.00,N/A,N/A,10,New York
+SAND-USD,The Sandbox vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,100 tokens,2%,USD 1 per $0.01,N/A,N/A,1000,MT4 server
+SGDJPY,Singapore Dollar vs Japanese Yen,FOREX,Forex,0.01,0.001,670,2.0,1,0,0.01,0.01,None,Wednesday,23:00,"SGD 100,000",500:1,JPY 1000 per 0.01,JPY,0.006700,20,MT4 server
+SOL-USD,Solana vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,1 coin,2%,USD 1 per $1.00,N/A,N/A,1000,MT4 server
+SPA35,Spain 35,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,EUR 1 x Index,2.0%,EUR 1 per 1.00,N/A,N/A,100,Madrid
+SPI200.fs,ASX SPI 200 Futures CFD,INDEX_FUTURES,Futures,1.00,1.00,25,1.0,2,0,0.01,0.01,None,WEDNESDAY,23:00,AUD 25 x Index,1%,AUD 25 per 1.00,N/A,N/A,10,Sydney
+SUSHI-USD,Sushi vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,100 tokens,2%,USD 1 per $0.01,N/A,N/A,1000,MT4 server
+SWI20,Swiss 20,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,CHF 1 x Index,0.5%,CHF 1 per 1.00,N/A,N/A,100,Zurich
+UK100,UK 100,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,GBP 1 x Index,0.5%,GBP 1 per 1.00,N/A,N/A,250,New York
+UKOIL,UK Crude Oil,COMMODITY_CASH,CFD,0.01,0.01,10,5,2,0,1,1,None,Friday,23:00,USD 10 Barrels,0.5%,USD 0.10 per $0.01,N/A,N/A,400,New York
+UNI-USD,Uniswap vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,10 tokens,2%,USD 1 per $0.10,N/A,N/A,1000,MT4 server
+US30,US 30,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,USD 1 x Index,0.5%,USD 1 per 1.00,N/A,N/A,250,New York
+US500,S&P 500,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,USD 1 x Index,0.5%,USD 1 per 1.00,N/A,N/A,250,New York
+USDCAD,US Dollar vs Canadian Dollar,FOREX,Forex,0.0001,0.00001,73000,1.5,1,0,0.01,0.01,None,Thursday,23:00,"USD 100,000",1000:1,CAD 10 per 0.0001,CAD,0.730000,100,MT4 server
+USDCHF,US Dollar vs Swiss Franc,FOREX,Forex,0.0001,0.00001,118000,1.5,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",1000:1,CHF 10 per 0.0001,CHF,1.180000,100,MT4 server
+USDCNH,US Dollar vs Chinese Yuan,FOREX,Forex,0.0001,0.00001,13800,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",500:1,CNH 10 per 0.0001,CNH,0.138000,100,MT4 server
+USDCZK,US Dollar vs Czech Republic Koruna,FOREX,Forex,0.0001,0.00001,4300,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",333:1,CZK 100 per 0.001,CZK,0.043000,20,MT4 server
+USDHUF,US Dollar vs Hungarian Forint,FOREX,Forex,0.0001,0.00001,270,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",500:1,HUF 1000 per 0.01,HUF,0.002700,20,MT4 server
+USDILS,US Dollar vs Israeli Shekel,FOREX,Forex,0.0001,0.00001,28000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",500:1,ILS 10 per 0.0001,ILS,0.280000,100,MT4 server
+USDJPY,US Dollar vs Japanese Yen,FOREX,Forex,0.01,0.001,670,1.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",1000:1,JPY 1000 per 0.01,JPY,0.006700,100,MT4 server
+USDMXN,US Dollar vs Mexico Peso,FOREX,Forex,0.0001,0.00001,4900,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",500:1,MXN 10 per 0.0001,MXN,0.049000,20,MT4 server
+USDNOK,US Dollar vs Norwegian Krone,FOREX,Forex,0.0001,0.00001,9000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",500:1,NOK 10 per 0.0001,NOK,0.090000,20,MT4 server
+USDPLN,US Dollar vs Polish Zloty,FOREX,Forex,0.0001,0.00001,25000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",500:1,PLN 10 per 0.0001,PLN,0.250000,50,MT4 server
+USDSEK,US Dollar vs Swedish Krona,FOREX,Forex,0.0001,0.00001,9500,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",500:1,SEK 10 per 0.0001,SEK,0.095000,20,MT4 server
+USDSGD,US Dollar vs Singapore Dollar,FOREX,Forex,0.0001,0.00001,75000,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",500:1,SGD 10 per 0.0001,SGD,0.750000,20,MT4 server
+USDTHB,US Dollars vs Thai Baht,FOREX,Forex,0.0001,0.00001,2900,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",333:1,THB 100 per 0.001,THB,0.029000,20,MT4 server
+USDTWD,US Dollar vs Taiwan Dollar 1 Month,FOREX,Forex,0.0001,0.00001,3100,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",333:1,TWD 1000 per 0.01,TWD,0.031000,20,GMT
+USDZAR,US Dollar vs South Africa Rand,FOREX,Forex,0.0001,0.00001,5500,3.0,1,0,0.01,0.01,None,Wednesday,23:00,"USD 100,000",1000:1,ZAR 10 per 0.0001,ZAR,0.055000,20,MT4 server
+USOIL,US Crude Oil,COMMODITY_CASH,CFD,0.01,0.01,10,5,2,0,1,1,None,Friday,23:00,USD 10 Barrels,0.5%,USD 0.10 per $0.01,N/A,N/A,400,New York
+USTECH,US Tech 100,INDEX_CASH,CFD,1.00,1.00,1,1.0,2,0,1,1,None,WEDNESDAY,23:00,USD 1 x Index,0.5%,USD 1 per 1.00,N/A,N/A,250,New York
+WTI.fs,WTI Crude Oil Futures CFD,COMMODITY_FUTURES,Futures,0.10,0.01,1000,5,2,0,0.01,0.01,None,WEDNESDAY,23:00,"1,000 barrels",1%,USD 100 per 0.10,N/A,N/A,10,New York
+XAGUSD,Silver vs US Dollars,BULLION,CFD,0.1,0.01,5000,3,2,0,0.01,0.01,None,Wednesday,23:00,"5,000",1000:1,USD 500 per 0.1,N/A,N/A,20,MT4 server
+XAUAUD,Gold vs Australian Dollar,BULLION,CFD,1.00,0.01,100,35,2,0,0.01,0.01,None,Wednesday,23:00,100,1000:1,AUD 100 per 1.00,N/A,N/A,20,MT4 server
+XAUCHF,Gold vs Swiss Franc,BULLION,CFD,1.00,0.01,100,35,2,0,0.01,0.01,None,Wednesday,23:00,100,1000:1,CHF 100 per 1.00,N/A,N/A,20,MT4 server
+XAUEUR,Gold vs Euro,BULLION,CFD,1.00,0.01,100,35,2,0,0.01,0.01,None,Wednesday,23:00,100,1000:1,EUR 100 per 1.00,N/A,N/A,20,MT4 server
+XAUGBP,Gold vs British Pound,BULLION,CFD,1.00,0.01,100,35,2,0,0.01,0.01,None,Wednesday,23:00,100,1000:1,GBP 100 per 1.00,N/A,N/A,20,MT4 server
+XAUUSD,Gold vs US Dollar,BULLION,CFD,1.00,0.01,100,35,2,0,0.01,0.01,None,Wednesday,23:00,100,1000:1,USD 100 per 1.00,N/A,N/A,20,MT4 server
+XLMUSD,Stellar lumen vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,"1,000 tokens",2%,USD 1 per $0.001,N/A,N/A,200,MT4 server
+XPTUSD,Platinum vs US Dollar,BULLION,CFD,1.00,0.01,100,35,2,0,0.01,0.01,None,Wednesday,23:00,100,500:1,USD 100 per 1.00,N/A,N/A,10,MT4 server
+XRPUSD,Ripple vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,0.10,0.10,None,Friday,23:00,"1,000 coins",1%,USD 1 per $0.001,N/A,N/A,200,MT4 server
+XTZ-USD,Tezos vs USD,CRYPTO,CFD,1.00,0.01,1,50,2,0,1,1,None,Friday,23:00,10 tokens,2%,USD 1 per $0.10,N/A,N/A,1000,MT4 server
+ZARJPY,South Africa Rand vs Japanese Yen,FOREX,Forex,0.01,0.001,670,2.0,1,0,0.01,0.01,None,Wednesday,23:00,"ZAR 100,000",1000:1,JPY 100 per 0.001,JPY,0.006700,20,MT4 server

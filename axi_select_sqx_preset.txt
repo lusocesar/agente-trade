@@ -1,0 +1,78 @@
+
+============================================================
+  EURUSD — Euro vs US Dollar
+============================================================
+  Broker profile........................ Axi Select
+  Instrument............................ EURUSD
+  Data type............................. Forex
+  Description........................... Euro vs US Dollar
+  Pip/Tick size......................... 0.0001
+  Pip/Tick step......................... 0.00001
+  Point value in $...................... 100000
+  Default spread * pips................. 1.0
+  Default slippage * pips............... 1
+  Min distance.......................... 0
+  Order size multiplier................. 0.01
+  Order size step....................... 0.01
+  Default commissions model............. None
+  Swap Use.............................. true
+  Swap type............................. money
+  Swap Long ($/day)..................... 0
+  Swap Short ($/day).................... 0
+  Triple swap on........................ Wednesday
+  Rollout hour.......................... 23:00
+============================================================
+
+
+============================================================
+  XAUUSD — Gold vs US Dollar
+============================================================
+  Broker profile........................ Axi Select
+  Instrument............................ XAUUSD
+  Data type............................. CFD
+  Description........................... Gold vs US Dollar
+  Pip/Tick size......................... 1.00
+  Pip/Tick step......................... 0.01
+  Point value in $...................... 100
+  Default spread * pips................. 35
+  Default slippage * pips............... 2
+  Min distance.......................... 0
+  Order size multiplier................. 0.01
+  Order size step....................... 0.01
+  Default commissions model............. None
+  Swap Use.............................. true
+  Swap type............................. money
+  Swap Long ($/day)..................... 0
+  Swap Short ($/day).................... 0
+  Triple swap on........................ Wednesday
+  Rollout hour.......................... 23:00
+============================================================
+
+
+============================================================
+[SÍMBOLO NÃO ENCONTRADO: NAS100]
+
+============================================================
+  EURAUD — Euro vs Australian Dollar
+============================================================
+  Broker profile........................ Axi Select
+  Instrument............................ EURAUD
+  Data type............................. Forex
+  Description........................... Euro vs Australian Dollar
+  Pip/Tick size......................... 0.0001
+  Pip/Tick step......................... 0.00001
+  Point value in $...................... 65000
+  Default spread * pips................. 3.0
+  Default slippage * pips............... 1
+  Min distance.......................... 0
+  Order size multiplier................. 0.01
+  Order size step....................... 0.01
+  Default commissions model............. None
+  Swap Use.............................. true
+  Swap type............................. money
+  Swap Long ($/day)..................... 0
+  Swap Short ($/day).................... 0
+  Triple swap on........................ Wednesday
+  Rollout hour.......................... 23:00
+============================================================
+
